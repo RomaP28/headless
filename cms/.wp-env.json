@@ -1,0 +1,20 @@
+{
+  "core": null,
+  "phpVersion": "8.3",
+  "testsEnvironment": false,
+  "plugins": [
+    "https://downloads.wordpress.org/plugin/wp-graphql.zip",
+    "https://downloads.wordpress.org/plugin/advanced-custom-fields.zip",
+    "https://github.com/wp-graphql/wpgraphql-acf/releases/latest/download/wpgraphql-acf.zip",
+    "https://downloads.wordpress.org/plugin/wordpress-seo.zip",
+    "https://github.com/ashhitch/wp-graphql-yoast-seo/releases/latest/download/wp-graphql-yoast-seo.zip"
+  ],
+  "mappings": {
+    "wp-content/mu-plugins": "./mu-plugins"
+  },
+  "config": {
+    "WP_DEBUG": true,
+    "WP_DEBUG_LOG": true,
+    "GRAPHQL_DEBUG": true
+  }
+}
